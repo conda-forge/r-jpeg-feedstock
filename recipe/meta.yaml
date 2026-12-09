@@ -3,7 +3,7 @@
 
 package:
   name: r-jpeg
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -14,7 +14,7 @@ source:
     - 0001-Windows-Use-pkg-config-for-libjpeg-discovery.patch
 
 build:
-  number: 1
+  number: 2
   rpaths:
     - lib/R/lib/
     - lib/
