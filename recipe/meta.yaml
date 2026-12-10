@@ -1,4 +1,4 @@
-{% set version = "0.1-11" %}
+{% set version = "0.1-12" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,12 +9,12 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/jpeg_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/jpeg/jpeg_{{ version }}.tar.gz
-  sha256: 2139efbd48fbcc590a401e40215573f4a214432536bc8967caa163a833b03729
+  sha256: ba821fcb2b7e02d39995441d73956e4f2de528349a393e3630df1a3e0401a9f0
   patches:
     - 0001-Windows-Use-pkg-config-for-libjpeg-discovery.patch
 
 build:
-  number: 1
+  number: 0
   rpaths:
     - lib/R/lib/
     - lib/
